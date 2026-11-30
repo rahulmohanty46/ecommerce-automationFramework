@@ -1,5 +1,4 @@
-SauceDemo E-commerce Automation | Playwright & JavaScript
-# SauceDemo E-commerce Website – Automation Testing
+# SauceDemo E-commerce Automation | Playwright & JavaScript
 
 ## About the Project
 
@@ -55,7 +54,7 @@ The following functionalities were covered in this project:
 The project follows a structured approach to keep test scripts, page files, locators and test data separate.
 
 ```text
-SauceDemo-Automation/
+ecommerce-automationFramework/
 │
 ├── .github/
 ├── e2e/
@@ -74,7 +73,7 @@ SauceDemo-Automation/
 
 ### Folder Description
 
-- **e2e:** Contains end-to-end test-related files.
+- **e2e:** Contains end-to-end testing related files.
 - **locator:** Stores locators for different web pages.
 - **pages:** Contains page-related files and reusable page methods.
 - **testData:** Stores test data used during test execution.
@@ -87,13 +86,13 @@ SauceDemo-Automation/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rahulmohanty46/ecommerce-automationFramework.git
 ```
 
 **2. Navigate to the project folder**
 
 ```bash
-cd SauceDemo-Automation
+cd ecommerce-automationFramework
 ```
 
 **3. Install dependencies**
@@ -108,7 +107,7 @@ npm install
 npx playwright install
 ```
 
-**5. Run the test cases**
+**5. Run the automation test cases**
 
 ```bash
 npx playwright test
@@ -134,4 +133,4 @@ While working on this project, I got practical experience with:
 
 ## Project Purpose
 
-This project was created as part of my learning journey in automation testing. It helped me understand how to build and organize a Playwright automation framework and automate a real-world-like e-commerce user flow.
+This project was created as part of my learning journey in automation testing. It helped me understand how to build and organize a Playwright automation framework and automate an e-commerce user flow.
